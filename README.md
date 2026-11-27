@@ -51,5 +51,6 @@ AI-powered translation platform — 1st place winner at GDSC TechSprint.
 - GitHub: [@priiyaaannshu](https://github.com/priiyaaannshu)
 
 ---
+<p align="center"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priiyaaannshu/priiyaaannshu/output/snake-dark.svg"> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priiyaaannshu/priiyaaannshu/output/snake.svg"> <img alt="Snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/priiyaaannshu/priiyaaannshu/output/snake.svg"> </picture> </p>
 
 ⭐️ Thanks for stopping by!
